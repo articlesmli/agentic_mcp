@@ -12,5 +12,12 @@
     "expected_tool": null,
     "max_steps": 2,
     "must_contain": ["Model Context Protocol"]
+  },
+  {
+    "id": "eval_003_multi_agent_planning",
+    "prompt": "Can you check the logs for errors and summarize findings?",
+    "expected_tool": "analyze_local_logs",
+    "max_steps": 4,
+    "must_contain": ["plan steps completed"]
   }
 ]
