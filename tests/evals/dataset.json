@@ -1,0 +1,16 @@
+[
+  {
+    "id": "eval_001_log_search",
+    "prompt": "Can you check the logs at /app/src/server_tools.py for the keyword 'def'?",
+    "expected_tool": "analyze_local_logs",
+    "max_steps": 3,
+    "must_contain": ["def"]
+  },
+  {
+    "id": "eval_002_general_query",
+    "prompt": "What is the Model Context Protocol in simple terms?",
+    "expected_tool": null,
+    "max_steps": 2,
+    "must_contain": ["Model Context Protocol"]
+  }
+]
